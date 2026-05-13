@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Escola de Ballet Estrela</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#ffa2c7;
+      color:#000000;
+    }
+
+    header{
+      background: linear-gradient(135deg, #fdb4d6, #f59cc5);
+      color:white;
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:32px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    /* HERO SEM FOTO */
+
+    .hero{
+      height:90vh;
+      background: linear-gradient(135deg, #ffaad3, #f59cc5);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:rgb(255, 255, 255);
+      padding:20px;
+    }
+
+    .hero-content{
+      background:rgba(255,255,255,0.15);
+      padding:40px;
+      border-radius:20px;
+      backdrop-filter: blur(8px);
+      box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    }
+
+    .hero h2{
+      font-size:48px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:#e466a5;
+      color:white;
+      padding:15px 30px;
+      text-decoration:none;
+      border-radius:30px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e9e6e7;
+    }
+
+    section{
+      padding:70px 40px;
+    }
+
+    .sobre{
+      text-align:center;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .sobre h2{
+      margin-bottom:20px;
+      color:#d4178c;
+      font-size:36px;
+    }
+
+    .cursos{
+      background:#ce76a5;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .card h3{
+      color:#000000;
+      margin-bottom:15px;
+    }
+
+    .galeria{
+      text-align:center;
+    }
+
+    .galeria img{
+      width:300px;
+      border-radius:15px;
+      margin:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    footer{
+      background:#000000;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:34px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Encanto Ballet</h1>
+
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Encanto Ballet</h2>
+
+      <p>
+        Desenvolvendo talento, disciplina e confiança através da dança.
+      </p>
+
+      <a href="#contato" class="btn">Matricule-se</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="sobre">
+
+    <h2>Sobre Nossa Escola</h2>
+
+    <p>
+      O studio encanto ballet oferece aulas para crianças,
+      adolescentes e jovens.
+
+      Nosso objetivo é ensinar ballet clássico de forma divertida,
+      inclusiva e profissional, acolhendo meninas e meninos
+      apaixonados pela dança.
+    </p>
+
+  </section>
+
+  <section id="cursos" class="cursos">
+
+    <div class="sobre">
+
+      <h2>Nossos Cursos</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Ballet Infantil</h3>
+
+          <p>
+            Aulas lúdicas para crianças de 3 a 7 anos.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Ballet Juvenil</h3>
+
+          <p>
+            Técnicas clássicas para alunos de 8 a 15 anos.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Ballet Avançado</h3>
+
+          <p>
+            Preparação para apresentações e competições.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="galeria" class="galeria">
+
+    <h2 style="color:#ff96e7; margin-bottom:30px;">
+      Galeria
+    </h2>
+
+    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=80">
+
+    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80">
+
+    <img src="https://images.unsplash.com/photo-1524594154908-eddba9a0a0ef?auto=format&fit=crop&w=600&q=80">
+
+  </section>
+
+  <section id="contato" class="sobre">
+
+    <h2>Contato</h2>
+
+    <p>Email: contato@Sudioencantoballet.com</p>
+
+    <p>Telefone: (11) 98807-6740</p>
+
+    <p>Endereço: Rua Cristal, 312- SP</p>
+
+  </section>
+
+  <footer>
+    <p>
+      © 2026 Escola de Ballet Estrela - Todos os direitos reservados.
+    </p>
+  </footer>
+
+</body>
+</html>
